@@ -1,0 +1,8 @@
+{
+  "matchday": 12,
+  "as_of": "2026-12-07",
+  "graded_matches": 72,
+  "frozen_code_verified": true,
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.14.4"
+}
