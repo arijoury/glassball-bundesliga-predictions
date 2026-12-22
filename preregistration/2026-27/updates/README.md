@@ -6,6 +6,7 @@ Ranked probability score of the **frozen** forecast so far (lower is better):
 
 | Update | Matchday | Matches graded | Glass box (Dixon-Coles) | GBM (Elo + form) | Bookmakers (avg. closing odds) | Base rates |
 |---|---|---|---|---|---|---|
+| [2026-12-21_md14](2026-12-21_md14/SUMMARY.md) | 14 | 90 | 0.2040 | 0.2046 | 0.2004 | 0.2287 |
 | [2026-12-14_md13](2026-12-14_md13/SUMMARY.md) | 13 | 81 | 0.2070 | 0.2089 | 0.2076 | 0.2314 |
 | [2026-12-07_md12](2026-12-07_md12/SUMMARY.md) | 12 | 72 | 0.1999 | 0.2030 | 0.2036 | 0.2283 |
 | [2026-11-30_md11](2026-11-30_md11/SUMMARY.md) | 11 | 63 | 0.2004 | 0.2044 | 0.2038 | 0.2266 |

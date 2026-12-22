@@ -1,0 +1,5 @@
+model,matches,rps,brier,logloss,accuracy
+Glass box (Dixon-Coles),90,0.20401,0.58483,0.97862,0.56667
+GBM (Elo + form),90,0.20463,0.58327,0.97957,0.54444
+Bookmakers (avg. closing odds),90,0.20040,0.57679,0.97095,0.56667
+Base rates,90,0.22867,0.63071,1.04632,0.48889
